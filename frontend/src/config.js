@@ -1,0 +1,1 @@
+export const API_BASE_URL = 'http://localhost:3000'; // 根据实际后端地址修改
